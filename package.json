@@ -1,0 +1,13 @@
+{
+  "name": "scarecrow-stand",
+  "version": "1.0.0",
+  "description": "Scarecrow Stand: an original arcade shooter for the browser. Keep the crows out of the corn.",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes http-server -c-1 ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
